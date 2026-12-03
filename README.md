@@ -10,7 +10,7 @@
 
 Paver Editor is a drag and drop based block editor (or page builder).
 
-For detailed instructions on how to use the editor in Laravel, see the [documentation](https://pavereditor.com/docs).
+For detailed instructions on how to use the editor in Laravel, see the [documentation](https://github.com/jeffreyvr/paver/blob/main/docs/beta/laravel-installation.md).
 
 ## Contributors
 * [Jeffrey van Rossum](https://github.com/jeffreyvr)
